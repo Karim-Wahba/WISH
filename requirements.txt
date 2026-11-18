@@ -1,0 +1,11 @@
+# LLaVA-1.5, BakLLaVA, Qwen3-VL, LLaVA-OneVision-1.5 (tested versions)
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.13.0
+torchvision==0.28.0+cu130
+transformers==4.57.6
+accelerate==1.14.0
+einops==0.8.2
+numpy==2.2.6
+pillow==12.3.0
+opencv-python==5.0.0.93
+matplotlib==3.10.9
