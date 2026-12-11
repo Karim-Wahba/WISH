@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wish-vlm"
+dynamic = ["version"]
+description = "WISH: Word-Informed Selection of Heads for Vision-Language Explainability"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+    { name = "Karim Wahba" },
+    { name = "Madhav Iyengar" },
+    { name = "Walid Bousselham" },
+    { name = "Hilde Kuehne" },
+]
+keywords = ["explainability", "vision-language models", "attention", "saliency", "interpretability"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.4",
+    "torchvision",
+    "transformers>=4.57",
+    "accelerate",
+    "einops",
+    "pillow",
+]
+
+[project.optional-dependencies]
+demo = ["numpy", "opencv-python", "matplotlib>=3.6"]
+test = ["pytest"]
+
+[project.scripts]
+wish-demo = "wish.demo:main"
+
+[project.urls]
+Homepage = "https://karim-wahba.github.io/wish/"
+Paper = "https://arxiv.org/abs/2611.35931"
+Repository = "https://github.com/Karim-Wahba/WISH"
+Changelog = "https://github.com/Karim-Wahba/WISH/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["wish", "wish.assets"]
+
+[tool.setuptools.dynamic]
+version = { attr = "wish.__version__" }
+
+[tool.setuptools.package-data]
+wish = ["py.typed"]
+"wish.assets" = ["*.jpg"]
