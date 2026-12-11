@@ -12,7 +12,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2611.35931-b31b1b.svg)](https://arxiv.org/abs/2611.35931)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f72b8.svg)](https://karim-wahba.github.io/wish/)
 [![PDF](https://img.shields.io/badge/Paper-PDF-555555.svg)](https://arxiv.org/pdf/2611.35931)
-[![PyPI](https://img.shields.io/pypi/v/wish-vlm.svg)](https://pypi.org/project/wish-vlm/)
+[![PyPI](https://img.shields.io/pypi/v/wish-vlm)](https://pypi.org/project/wish-vlm/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Karim-Wahba/WISH/blob/main/LICENSE)
 
 </div>
